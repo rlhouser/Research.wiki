@@ -9,3 +9,19 @@
 ## Measurements
 
 * J. Jung, E. Sit and H. Balakrishnan. [DNS Performance and the Effectiveness of Caching](http://www.nms.lcs.mit.edu/papers/dns-ton2002.pdf), IEEE/ACM Transactions on Networking, 2002.
+
+* Pawel Foremski, Oliver Gasser and Giovane C. M. Moura. [DNS Observatory: The Big Picture of the DNS](https://www.net.in.tum.de/fileadmin/bibtex/publications/papers/foremski2019dns.pdf), IMC, 2019.
+
+* Gao, Hongyu and Yegneswaran, Vinod and Chen, Yan and Porras, Phillip and Ghosh, Shalini and Jiang, Jian and Duan, Haixin. [An Empirical Reexamination of Global DNS Behavior](http://www.csl.sri.com/users/vinod/papers/sie-dns.pdf), SIGCOMM 2013. 
+
+* Marc Kührer, Thomas Hupperich, Jonas Bushart, Christian Rossow and Thorsten and Holz. [Going Wild: Large-Scale Classification of Open DNS Resolvers](https://dl.acm.org/doi/abs/10.1145/2815675.2815683), IMC, 2015
+
+* Moritz Müller, Giovane C. M. Moura,  Ricardo de O. Schmidt and John Heidemann. [Recursives in the Wild: Engineering Authoritative DNS Servers](https://www.isi.edu/~johnh/PAPERS/Mueller17a.pdf), IMC 2017.
+
+* Jian Jiang, Jinjin Liang, Kang Li, Jun Li, Haixin Duan and Jianping Wu. [Ghost Domain Names: Revoked Yet Still Resolvable](https://eprints.networks.imdea.org/200/1/Ghost%20domain%20names%20-%202012%20EN.pdf), NDSS 2012.
+
+* Yehuda Afek, Anat Bremler-Barr, and Lior Shafir. [NXNSAttack: Recursive DNS Inefficiencies and Vulnerabilities](https://www.usenix.org/system/files/sec20-afek.pdf), USENIX Security 2020.
+
+* Giovane C. M. Moura, John Heidemann, Ricardo de O. Schmidt and Wes Hardaker. [Cache Me If You Can: Effects of DNS Time-to-Live](https://www.isi.edu/~johnh/PAPERS/Moura19b.pdf), IMC 2019.
+
+* Chung, Taejoong and Choffnes, David and Mislove, Alan. [Tunneling for Transparency: A Large-Scale Analysis of End-to-End Violations in the Internet](https://dl.acm.org/doi/10.1145/2987443.2987455), IMC 2016.
