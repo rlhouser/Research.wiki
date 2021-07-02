@@ -40,8 +40,16 @@ Note: The project has a [GitHub Repository](https://github.com/SmartData-Polito/
 
 ### Defenses
 
-Venugopalan Ramasubramanian and Emin Gün Sirer. [The Design and Implementation of a Next Generation Name Service for the Internet] (http://www.cs.cornell.edu/people/egs/papers/codons-sigcomm.pdf), SIGCOMM, 2004
+* Venugopalan Ramasubramanian and Emin Gün Sirer. [The Design and Implementation of a Next Generation Name Service for the Internet] (http://www.cs.cornell.edu/people/egs/papers/codons-sigcomm.pdf), SIGCOMM, 2004
+
+* L. Yuan, C. Chen, P. Mohapatra, C. Chuah, and K. Kant. [A Proxy View of Quality of Domain Name Service, Poisoning Attacks and Survival Strategies](https://dl.acm.org/doi/10.1145/2461321.2461324) ACM Transactions on Internet Technology, 2013.
+
+* A. Kalafut and M. Gupta. [Pollution Resilience for DNS Resolvers](https://www.cis.gvsu.edu/~kalafuta/papers/akalafut_icc09.pdf). In 2009 IEEE International Conference on Communications.
 
 ### Domain Shadowing
 
 * Daiping Liu, Zhou Li, Kun Du, Haining Wang, Baojun Liu, and Haixin Duan. [Don’t Let One Rotten Apple Spoil the Whole Barrel: Towards Automated Detection of Shadowed Domains.](https://acmccs.github.io/papers/p537-liuA.pdf), ACM SIGSAC Conference on Computer and Communications Security, 2017.
+
+### Measurements
+
+David Dagon , Manos Antonakakis , Kevin Day , Xiapu Luo , Christopher P. Lee and Wenke Lee. [Recursive DNS Architectures and Vulnerability Implications](https://astrolavos.gatech.edu/articles/recursive_dns_architectures.pdf), NDSS, 2009.
