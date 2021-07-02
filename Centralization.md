@@ -1,0 +1,1 @@
+Luciano Zembruzki [dnstracker: Measuring Centralization of DNS Infrastructure in the Wild](https://www.lume.ufrgs.br/bitstream/handle/10183/211275/001114940.pdf?sequence=1) Ph.D. Dissertation, Universidade Federal Do Rio Grande Do Sul, 2020.
