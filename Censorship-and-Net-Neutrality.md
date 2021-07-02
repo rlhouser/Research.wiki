@@ -6,4 +6,6 @@
 
 * Nicholas Weaver, Christian Kreibich, and Vern Paxson. [Redirecting DNS for Ads and Profit](https://www.icsi.berkeley.edu/pubs/networking/redirectingdnsforads11.pdf), USENIX Workshop on Free and Open Communications on the Internet, 2011.
 
+* Christian Kreibich, Nicholas Weaver, Boris Nechaev, and Vern Paxson. [Netalyzr: Illuminating the Edge Network] (http://www1.icsi.berkeley.edu/~nweaver/papers/2010-imc-netalyzr.pdf). IMC, 2010.
+
 * Chao Zhang, Cheng Huang, Keith W. Ross, Dave Maltz, and Jin Li. [Inflight Modifications of Content: Who are the Culprits?](https://www.usenix.org/legacy/event/leet11/tech/full_papers/Zhang.pdf), USENIX, 2011.
