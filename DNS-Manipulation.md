@@ -52,4 +52,10 @@ Note: The project has a [GitHub Repository](https://github.com/SmartData-Polito/
 
 ### Measurements
 
-David Dagon , Manos Antonakakis , Kevin Day , Xiapu Luo , Christopher P. Lee and Wenke Lee. [Recursive DNS Architectures and Vulnerability Implications](https://astrolavos.gatech.edu/articles/recursive_dns_architectures.pdf), NDSS, 2009.
+* David Dagon , Manos Antonakakis , Kevin Day , Xiapu Luo , Christopher P. Lee and Wenke Lee. [Recursive DNS Architectures and Vulnerability Implications](https://astrolavos.gatech.edu/articles/recursive_dns_architectures.pdf), NDSS, 2009.
+
+* Nicholas Weaver, Christian Kreibich, and Vern Paxson. [Redirecting DNS for Ads and Profit](https://www.icsi.berkeley.edu/pubs/networking/redirectingdnsforads11.pdf), USENIX Workshop on Free and Open Communications on the Internet, 2011.
+
+* Christian Kreibich, Nicholas Weaver, Boris Nechaev, and Vern Paxson. [Netalyzr: Illuminating the Edge Network] (http://www1.icsi.berkeley.edu/~nweaver/papers/2010-imc-netalyzr.pdf). IMC, 2010.
+
+* Nicholas Weaver , Christian Kreibich , Boris Nechaev and Vern Paxson. [Implications of Netalyzr’s DNS Measurements](http://www.icsi.berkeley.edu/pubs/networking/implicationsofnetalyzrsdns11.pdf), Securing and Trusting Internet Names (SATIN), 2011.
