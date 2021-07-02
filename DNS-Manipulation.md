@@ -35,10 +35,7 @@ Note: The project has a [GitHub Repository](https://github.com/SmartData-Polito/
 
 * Johann Schlamp, Josef Gustafsson, Matthias Wa ̈hlisch, Thomas Schmidt, and Georg Carle. [The Abandoned Side of the Internet: Hijacking Internet Resources When Domain Names Expire](http://page.mi.fu-berlin.de/waehl/papers/sgwsc-asihir-15.pdf), Traffic Monitoring and Analysis, 2015
 
-* Thomas Vissers, Timothy Barron, Tom Van Goethem, Wouter Joosen, and Nick Nikiforakis. [The Wolf of Name Street: Hijacking Domains Through Their Nameservers](https://www.securitee.org/files/dnshijack_ccs2017.pdf). CCS 2017.
-
-
-### Defenses
+* Chaz Lever, Robert Walls, Yacin Nadji, David Dagon, Patrick McDaniel, Manos Antonakakis. [Domain-Z: 28 Registrations Later](https://chazlever.com/publications/domain-z-ieee.pdf), IEEE Symposium on Security and Privacy, 2016.
 
 * Venugopalan Ramasubramanian and Emin Gün Sirer. [The Design and Implementation of a Next Generation Name Service for the Internet] (http://www.cs.cornell.edu/people/egs/papers/codons-sigcomm.pdf), SIGCOMM, 2004
 
