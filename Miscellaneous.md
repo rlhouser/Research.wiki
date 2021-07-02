@@ -5,3 +5,7 @@
 ## Cybercrime Networks and Services
 
 * Grier et al. [Manufacturing Compromise: The Emergence of Exploit-as-a-Service](http://cseweb.ucsd.edu/~voelker/pubs/eaas-ccs12.pdf), CCS 2012.
+
+## Measurements
+
+* J. Jung, E. Sit and H. Balakrishnan. [DNS Performance and the Effectiveness of Caching](http://www.nms.lcs.mit.edu/papers/dns-ton2002.pdf), IEEE/ACM Transactions on Networking, 2002.
