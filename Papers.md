@@ -4,7 +4,11 @@
 
 [Centrality](https://github.com/rlhouser/DNS/wiki/Centralization)
 
+[DNS Privacy](https://github.com/rlhouser/DNS/wiki/DNS-Privacy)
+
 [Typosquatting and Bitsquatting](https://github.com/rlhouser/DNS/wiki/Typosquatting-and-Bitsquatting)
+
+[Website Fingerprinting](https://github.com/rlhouser/DNS/wiki/Website-Fingerprinting)
 
 [Mischellaneous](https://github.com/rlhouser/DNS/wiki/Miscellaneous)
 
