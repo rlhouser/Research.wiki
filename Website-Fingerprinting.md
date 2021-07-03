@@ -10,10 +10,10 @@
 
 * Weiqi Cui, Tao Chen, Christian Fields, Julianna Chen, Anthony Sierra, and Eric Chan-Tin. [Revisiting Assumptions for Website Fingerprinting Attacks](https://dl.acm.org/doi/abs/10.1145/3321705.3329802), Asia CCS, 2019
 
-* Blake Anderson and David McGrew. [TLS Beyond the Browser: Combining End Host and Network Data to Understand Application Behavior(https://dl.acm.org/doi/pdf/10.1145/3355369.3355601), IMC 2019.
+* Blake Anderson and David McGrew. [TLS Beyond the Browser: Combining End Host and Network Data to Understand Application Behavior](https://dl.acm.org/doi/pdf/10.1145/3355369.3355601), IMC 2019.
 
 * Ziqing Zhang, Cuicui Kang, Gang Xiong, and Zhen Li. [Deep Forest with LRRS Feature for Fine-grained Website Fingerprinting with Encrypted SSL/TLS](https://dl.acm.org/doi/10.1145/3357384.3357993), ACM International Conference on Information and Knowledge Management (CIKM), 2019.
 
 * Payap Sirinam, Nate Mathews, Mohammad Saidur Rahman, and Matthew Wright. [Triplet Fingerprinting: More Practical and Portable Website Fingerprinting with N-shot Learning](https://dl.acm.org/doi/pdf/10.1145/3319535.3354217), CCS, 2019.
 
-* Tao Wang and Ian Goldberg. [On Realistically Attacking Tor with Website Fingerprinting], (http://cacr.uwaterloo.ca/techreports/2015/cacr2015-09.pdf), Proceedings on Privacy Enhancing Technologies, 2016.
+* Tao Wang and Ian Goldberg. [On Realistically Attacking Tor with Website Fingerprinting](http://cacr.uwaterloo.ca/techreports/2015/cacr2015-09.pdf), Proceedings on Privacy Enhancing Technologies, 2016.
