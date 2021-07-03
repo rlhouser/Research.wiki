@@ -1,0 +1,2 @@
+
+* ICANN Security and Stability Advisory Committee. [The Implications of DNS over HTTPS and DNS over TLS](https://www.icann.org/en/system/files/files/sac-109-en.pdf). Technical Report SAC109, ICANN, March 2020.
