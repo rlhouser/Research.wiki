@@ -6,6 +6,8 @@
 
 * Grier et al. [Manufacturing Compromise: The Emergence of Exploit-as-a-Service](http://cseweb.ucsd.edu/~voelker/pubs/eaas-ccs12.pdf), CCS 2012.
 
+* Maria Konte, Nick Feamster and Jaeyeon Jung. [Dynamics of Online Scam Hosting Infrastructure](https://www.researchgate.net/publication/220850327_Dynamics_of_Online_Scam_Hosting_Infrastructure), Passive and Active Network Measurement, 2009. 
+
 ## Measurements
 
 * J. Jung, E. Sit and H. Balakrishnan. [DNS Performance and the Effectiveness of Caching](http://www.nms.lcs.mit.edu/papers/dns-ton2002.pdf), IEEE/ACM Transactions on Networking, 2002.
