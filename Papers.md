@@ -6,6 +6,8 @@
 
 [DNS Privacy](https://github.com/rlhouser/DNS/wiki/DNS-Privacy)
 
+[Fast Flux](https://github.com/rlhouser/DNS/wiki/Fast-Flux)
+
 [Typosquatting and Bitsquatting](https://github.com/rlhouser/DNS/wiki/Typosquatting-and-Bitsquatting)
 
 [Website Fingerprinting](https://github.com/rlhouser/DNS/wiki/Website-Fingerprinting)
