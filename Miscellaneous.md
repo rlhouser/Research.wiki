@@ -8,6 +8,12 @@
 
 * Maria Konte, Nick Feamster and Jaeyeon Jung. [Dynamics of Online Scam Hosting Infrastructure](https://www.researchgate.net/publication/220850327_Dynamics_of_Online_Scam_Hosting_Infrastructure), Passive and Active Network Measurement, 2009. 
 
+* Brett Stone-Gross, Marco Cova, Lorenzo Cavallaro, Bob Gilbert, Martin Szydlowski, Richard Kemmerer, Christopher Kruegel, and Giovanni Vigna. [Your Botnet is My Botnet: Analysis of a Botnet Takeover](https://sites.cs.ucsb.edu/~chris/research/doc/ccs09_botnet.pdf), CCS, 2009. 
+
+* Yin Zhang and Vern Paxson[Detecting Stepping Stones](https://www.usenix.org/legacy/events/sec2000/full_papers/zhangstepping/zhangstepping.pdf), USENIX Security, 2000.
+
+* Lixin Wang and Jianhua Yang. [A research survey in stepping-stone intrusion detection](https://jwcn-eurasipjournals.springeropen.com/track/pdf/10.1186/s13638-018-1303-2.pdf), EURASIP Journal on Wireless Communications and Networking, 2018. 
+
 ## Measurements
 
 * J. Jung, E. Sit and H. Balakrishnan. [DNS Performance and the Effectiveness of Caching](http://www.nms.lcs.mit.edu/papers/dns-ton2002.pdf), IEEE/ACM Transactions on Networking, 2002.
@@ -31,4 +37,16 @@
 * Lin Jin, Shuai Hao, Haining Wang and Chase Cotton.[Your Remnant Tells Secret: Residual Resolution in DDoS Protection Services](https://shhaos.github.io/papers/dsn18-dps.pdf), EEE/IFIP International Conference on Dependable Systems and Networks (DSN), 2018.
 
 * Chung, Taejoong and van Rijswijk-Deij, Roland and Choffnes, David and Levin, Dave and Maggs, Bruce M. and Mislove, Alan and Wilson, Christo. [Understanding the Role of Registrars in DNSSEC Deployment](https://www.cs.umd.edu/~dml/papers/dnssec_imc17.pdf), IMC, 2017.
+
+* Johanna Amann, Oliver Gasser, Quirin Scheitle, Lexi Brent, Georg Carle, and Ralph Holz. [Mission Accomplished? HTTPS Security after DigiNotar](https://www.icir.org/johanna/papers/imc17httpssecurity.pdf), IMC, 2017.
+
+* Q. Scheitle, T. Chung, J. Hiller, O. Gasser, J. Naab, R. van Rijswijk-Deij, O. Hohlfeld, R. Holz, D. Cho↵nes, A. Mislove and G. Carle. [A First Look at Certification Authority Authorization (CAA)](https://ccronline.sigcomm.org/wp-content/uploads/2018/05/sigcomm-ccr-final163.pdf), Computer Communication Review, 2018.
+
+* Hyeonmin Lee, Aniketh Gireesh, Amrita Vishwa Vidyapeetham, Roland van Rijswijk-Deij, Taekyoung Kwon. [A Longitudinal and Comprehensive Study of the DANE Ecosystem in Email](https://www.usenix.org/system/files/sec20-lee-hyeonmin.pdf), USENIX Security, 2020.
+
+* Liang Zhu, Duane Wessels and Allison Mankin. [Measuring DANE TLSA Deployment](https://www.isi.edu/~johnh/PAPERS/Zhu15a.pdf), International Workshop on Traffic Monitoring and Analysis, 2015.
+
+* Lucas Müller, Matthew Luckie, Bradley Huffaker, Kc Claffy, and Marinho Barcellos. [Challenges in Inferring Spoofed Traffic at IXPs](https://www.caida.org/catalog/papers/2019_challenges_inferring_spoofed_traffic/challenges_inferring_spoofed_traffic.pdf), CoNEXT, 2019.
+
+* Vern Paxson, Mihai Christodorescu, Mobin Javed, Josyula Rao, Reiner Sailer, Douglas Lee Schales, Mark Stoecklin. Kurt Thomas, Wietse Venema and Nicholas Weaver. [Practical Comprehensive Bounds on Surreptitious Communication Over DNS](https://www.usenix.org/system/files/conference/usenixsecurity13/sec13-paper_paxson.pdf), USENIX Security, 2013.
 
