@@ -50,3 +50,4 @@
 
 * Vern Paxson, Mihai Christodorescu, Mobin Javed, Josyula Rao, Reiner Sailer, Douglas Lee Schales, Mark Stoecklin. Kurt Thomas, Wietse Venema and Nicholas Weaver. [Practical Comprehensive Bounds on Surreptitious Communication Over DNS](https://www.usenix.org/system/files/conference/usenixsecurity13/sec13-paper_paxson.pdf), USENIX Security, 2013.
 
+* Lars Prehn, Franziska Lichtblau, and Anja Feldmann. [When Wells Run Dry: The 2020 IPv4 Address Market](When Wells Run Dry: The 2020 IPv4 Address Market), CoNEXT, 2020.
