@@ -50,4 +50,6 @@
 
 * Vern Paxson, Mihai Christodorescu, Mobin Javed, Josyula Rao, Reiner Sailer, Douglas Lee Schales, Mark Stoecklin. Kurt Thomas, Wietse Venema and Nicholas Weaver. [Practical Comprehensive Bounds on Surreptitious Communication Over DNS](https://www.usenix.org/system/files/conference/usenixsecurity13/sec13-paper_paxson.pdf), USENIX Security, 2013.
 
-* Lars Prehn, Franziska Lichtblau, and Anja Feldmann. [When Wells Run Dry: The 2020 IPv4 Address Market](When Wells Run Dry: The 2020 IPv4 Address Market), CoNEXT, 2020.
+* Lars Prehn, Franziska Lichtblau, and Anja Feldmann. [When Wells Run Dry: The 2020 IPv4 Address Market](https://dl.acm.org/doi/pdf/10.1145/3386367.3431301), CoNEXT, 2020.
+
+* Ioana Livadariu, Ahmed Elmokashfi, Amogh Dhamdhere and KC Claffy. [A First Look at IPv4 Transfer Markets](https://www.caida.org/catalog/papers/2013_first_look_transfer_markets/first_look_transfer_markets.pdf), CoNEXT, 2013.
