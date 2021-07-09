@@ -53,3 +53,6 @@
 * Lars Prehn, Franziska Lichtblau, and Anja Feldmann. [When Wells Run Dry: The 2020 IPv4 Address Market](https://dl.acm.org/doi/pdf/10.1145/3386367.3431301), CoNEXT, 2020.
 
 * Ioana Livadariu, Ahmed Elmokashfi, Amogh Dhamdhere and KC Claffy. [A First Look at IPv4 Transfer Markets](https://www.caida.org/catalog/papers/2013_first_look_transfer_markets/first_look_transfer_markets.pdf), CoNEXT, 2013.
+
+* Dennis Tatang, Carl Schneider, and Thorsten Holz. [Large-Scale Analysis of Infrastructure-Leaking DNS Servers](https://www.syssec.ruhr-uni-bochum.de/media/emma/veroeffentlichungen/2019/04/19/dimva19-leakingdns.pdf), International Conference on Detection of Intrusions and Malware, and Vulnerability Assessment, 2019.
+
