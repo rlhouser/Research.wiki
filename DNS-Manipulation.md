@@ -67,6 +67,8 @@ Note: The project has a [GitHub Repository](https://github.com/SmartData-Polito/
 
 * Lindsey Poole and Vivek S. Pai. [ConfiDNS: Leveraging Scale and History to Improve DNS Security](https://www.usenix.org/legacy/events/worlds06/tech/prelim_papers/poole/poole.pdf), USENIX Workshop on Real, Large Distributed Systems (WORLDS), 2006.
 
+* Eihal Alowaisheq, Siyuan Tang, Zhihao Wang, Fatemah Alharbi, Xiaojing Liao, and XiaoFeng Wang. [Zombie Awakening: Stealthy Hijacking of Active Domains through DNS Hosting Referral](https://www.xiaojingliao.com/uploads/9/7/0/2/97024238/ccs20-stalens.pdf), CCS 2020.
+
 ### Domain Shadowing
 
 * Daiping Liu, Zhou Li, Kun Du, Haining Wang, Baojun Liu, and Haixin Duan. [Don’t Let One Rotten Apple Spoil the Whole Barrel: Towards Automated Detection of Shadowed Domains.](https://acmccs.github.io/papers/p537-liuA.pdf), ACM SIGSAC Conference on Computer and Communications Security, 2017.
