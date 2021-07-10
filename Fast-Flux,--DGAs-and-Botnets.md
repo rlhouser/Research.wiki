@@ -1,3 +1,4 @@
+
 * Pierangelo Lombardo, Salvatore Saeli, Federica Bisio, Davide Bernardi and Danilo Massa. [Fast Flux Service Network Detection via Data Mining on Passive DNS Traffic](https://arxiv.org/pdf/1804.06316.pdf), ISC 2018.
 
 * Si-Yu Huang, Ching-Hao Mao, and Hahn-Ming Lee. [Fast-flux Service Network Detection Based on Spatial Snapshot Mechanism for Delay-free Detection](https://dl.acm.org/doi/10.1145/1755688.1755702), ACM Symposium on Information, Computer and Communications Security, 2010.
@@ -49,3 +50,7 @@
 * S. Khattak, N. R. Ramay, K. R. Khan, A. A. Syed and S. A. Khayam. [A Taxonomy of Botnet Behavior, Detection, and Defense](https://sysnet.lums.edu.pk/pdf/botTaxonomy.pdf), IEEE Communications Surveys & Tutorials, 2014. 
 
 * Mattia Zago, Manuel Gil Pérez and Gregorio Martinez Perez. [Scalable detection of botnets based on DGA](https://www.researchgate.net/publication/330490815_Scalable_detection_of_botnets_based_on_DGA_Efficient_feature_discovery_process_in_machine_learning_techniques), Soft Computing, 2019. 
+
+* Stefano Schiavoni, Federico Maggi, Lorenzo Cavallaro, and Stefano Zanero. [Phoenix: DGA-Based Botnet Tracking and Intelligence](http://www.syssec-project.eu/m/page-media/3/schiavoni-dimva14-phoenix.pdf), DIMVA, 2014.
+
+* Manos Antonakakis, Roberto Perdisci, Yacin Nadji, Nikolaos Vasiloglou, Saeed Abu-Nimeh, Wenke Lee and David Dagon. [From Throw-Away Traffic to Bots: Detecting the Rise of DGA-Based Malware](https://www.usenix.org/system/files/conference/usenixsecurity12/sec12-final127.pdf), USENIX Security, 2012.
