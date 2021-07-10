@@ -10,5 +10,5 @@
 
 * Leo Breiman, [Random Forests](https://link.springer.com/content/pdf/10.1023%2FA%3A1010933404324.pdf)
 
-
+* Johnson, Justin & Khoshgoftaar, Taghi. [Survey on deep learning with class imbalance](https://www.researchgate.net/publication/332165523_Survey_on_deep_learning_with_class_imbalance), Journal of Big Data, 2019.  
 
