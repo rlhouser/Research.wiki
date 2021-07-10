@@ -12,3 +12,8 @@
 
 * Johnson, Justin & Khoshgoftaar, Taghi. [Survey on deep learning with class imbalance](https://www.researchgate.net/publication/332165523_Survey_on_deep_learning_with_class_imbalance), Journal of Big Data, 2019.  
 
+* Nicolas Goix. [How to Evaluate the Quality of Unsupervised Anomaly Detection Algorithms?](https://arxiv.org/pdf/1607.01152v1.pdf),  ICML, 2016.
+
+* Stefan Axelsson, [The Base-Rate Fallacy and its Implications for the Difficulty of Intrusion Detection](http://www.raid-symposium.org/raid99/PAPERS/Axelsson.pdf), CCS, 1999.
+
+* Joshua J Gagne, Lauren Thompson, Kelly O’Keefe, and Aaron S Kesselheim. [Innovative research methods for studying treatments for rare diseases: methodological review](https://www.bmj.com/content/bmj/349/bmj.g6802.full.pdf), BMJ, 2014.
