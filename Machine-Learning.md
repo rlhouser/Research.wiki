@@ -17,3 +17,7 @@
 * Stefan Axelsson, [The Base-Rate Fallacy and its Implications for the Difficulty of Intrusion Detection](http://www.raid-symposium.org/raid99/PAPERS/Axelsson.pdf), CCS, 1999.
 
 * Joshua J Gagne, Lauren Thompson, Kelly O’Keefe, and Aaron S Kesselheim. [Innovative research methods for studying treatments for rare diseases: methodological review](https://www.bmj.com/content/bmj/349/bmj.g6802.full.pdf), BMJ, 2014.
+
+*  Mei-ling Shyu, Kanoksri Sarinnapakorn, Shu-ching Chen, Liwu Chang and Thomas Goldring. [Handling Nominal Features in Anomaly Intrusion Detection Problems](https://users.cs.fiu.edu/~chens/PDF/RIDE05.pdf), RIDE, 2005.
+
+* Andrew Pelleg. [X-means: Extending K-means with Efficient Estimation of the Number of Clusters](http://citeseerx.ist.psu.edu/viewdoc/download;jsessionid=A6261A314D60B2B5D4C02EE2000F6221?doi=10.1.1.19.3377&rep=rep1&type=pdf), International Conference on Machine Learning, 2000.
