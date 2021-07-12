@@ -12,3 +12,7 @@
 
 * Michael Butkiewicz, Harsha V. Madhyastha and Vyas Sekar. [Understanding Website Complexity: Measurements, Metrics, and Implications](https://web.eecs.umich.edu/~harshavm/papers/imc11.pdf), IMC, 2011.
 
+* Haiyan Xu, Zhaoxin Zhang, Jianen Yan and Xin Ma. [Evaluating the Impact of Name Resolution Dependence on the DNS](https://downloads.hindawi.com/journals/scn/2019/8565397.pdf), Security and Communication Networks, 2019.
+
+* Milivoj Simeonovski, Giancarlo Pellegrino, Christian Rossow, and Michael Backes. [Who Controls the Internet? Analyzing Global Threats using Property Graph Traversals](http://papers.www2017.com.au.s3-website-ap-southeast-2.amazonaws.com/proceedings/p647.pdf), WWW, 2017. 
+
