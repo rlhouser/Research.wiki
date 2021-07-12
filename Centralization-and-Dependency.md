@@ -14,3 +14,4 @@
 
 * Milivoj Simeonovski, Giancarlo Pellegrino, Christian Rossow, and Michael Backes. [Who Controls the Internet? Analyzing Global Threats using Property Graph Traversals](http://papers.www2017.com.au.s3-website-ap-southeast-2.amazonaws.com/proceedings/p647.pdf), WWW, 2017. 
 
+* Arun Natarajan, Peng Ning, Yao Liu, Sushil Jajodia and Steve E. Hutchinson. [NSDMiner: Automated Discovery of Network Service Dependencies](https://www.researchgate.net/publication/228441259_NSDMiner_Automated_Discovery_of_Network_Service_Dependencies), INFOCOM, 2012.
