@@ -30,3 +30,8 @@
 
 * Casey Deccio, Jeff Sedayao, Krishna Kant and Prasant Mohapatra. [Measuring Availability in the Domain Name System](https://www.researchgate.net/publication/221244602_Measuring_Availability_in_the_Domain_Name_System), INFOCOM, 2010.
 
+* Jeffrey Pang, James Hendricks, Aditya Akella, Roberto De Prisco, Bruce Maggs and Srinivasan Seshan. [Availability, Usage, and Deployment Characteristics of the Domain Name System](http://cs.uccs.edu/~scold/doc/literature/DNSp1-pangSigcomm2004.pdf), IMC, 2004.
+
+* Vasileios Pappas, Zhiguo Xu, Songwu Lu, Daniel Massey, Andreas Terzis, and Lixia Zhang. [Impact of Configuration Errors on DNS Robustness](https://www.cs.colostate.edu/~massey/pubs/conf/massey_sigcomm04.pdf), ACM SIGCOMM Computer Communication Review, 2004.
+
+
