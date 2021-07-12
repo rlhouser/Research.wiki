@@ -15,3 +15,13 @@
 * Milivoj Simeonovski, Giancarlo Pellegrino, Christian Rossow, and Michael Backes. [Who Controls the Internet? Analyzing Global Threats using Property Graph Traversals](http://papers.www2017.com.au.s3-website-ap-southeast-2.amazonaws.com/proceedings/p647.pdf), WWW, 2017. 
 
 * Arun Natarajan, Peng Ning, Yao Liu, Sushil Jajodia and Steve E. Hutchinson. [NSDMiner: Automated Discovery of Network Service Dependencies](https://www.researchgate.net/publication/228441259_NSDMiner_Automated_Discovery_of_Network_Service_Dependencies), INFOCOM, 2012.
+
+* Venugopalan Ramasubramanian and Emin Gün Sirer. [Perils of Transitive Trust in the Domain Name System](https://www.usenix.org/legacy/event/imc05/tech/full_papers/ramasubramanian/ramasubramanian.pdf), IMC, 2005.
+
+* Yehuda Afek and Anat Bremler-Barr and Lior Shafir. [NXNSAttack: Recursive DNS Inefficiencies and Vulnerabilities](https://www.usenix.org/system/files/sec20-afek.pdf), USENIX Security, 2020.
+
+* Hongyu Gao, Vinod Yegneswaran, Yan Chen, Phillip Porras, Shalini Ghosh, Jian Jiang, and Haixin Duan. [An Empirical Reexamination of Global DNS Behavior](http://www2.cs.uh.edu/~gnawali/courses/cosc6377-s14/papers/Gao13.pdf), ACM SIGCOMM, 2013.
+
+* Sebastian Castro, Min Zhang Wolfgang John, Duane Wessels and Kimberly Claffy. [Understanding and preparing for DNS evolution](https://www.caida.org/catalog/papers/2010_understanding_dns_evolution/understanding_dns_evolution.pdf), TMA, 2010.
+
+* Raffaele Sommese, Giovane C.M. Moura, Mattijs Jonker, Roland van Rijswijk-Deij, Alberto Dainotti, K.C. Claffy, and Anna Sperotto. [When parents and children disagree: Diving into DNS delegation inconsistency](https://www.caida.org/catalog/papers/2020_when_parents_children_disagree/when_parents_children_disagree.pdf), PAM, 2020.
