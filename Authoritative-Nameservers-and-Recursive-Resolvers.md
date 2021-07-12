@@ -6,7 +6,10 @@
 
 * Arthur Berger, Nicholas Weaver, Robert Beverly and Larry Campbell. [Internet Nameserver IPv4 and IPv6 Address Relationships](https://www.akamai.com/uk/en/multimedia/documents/technical-publication/internet-nameserver-ipv4-and-ipv6-address-relationships-technical-publication.pdf), IMC, 2013.
 
-* 
+* Quentin Jacquemart, Clément Pigout, Guillaume Urvoy-Keller. [Inferring the Deployment of Top Domains over Public Clouds using DNS Data](https://tma.roc.cnam.fr/Proceedings/TMA_Paper_8.pdf), ICT Systems Security and Privacy Protection - IFIP SEC, 2019.
+
+* Casey Deccio, Alden Hilton, Michael Briggs, Trevin Avery, and Robert Richardson. [Behind Closed Doors: A Network Tale of Spoofing, Intrusion, and False DNS Security](https://casey.byu.edu/papers/2020_imc_behind_closed_doors.pdf), IMC, 2020.
+
 
 
 
