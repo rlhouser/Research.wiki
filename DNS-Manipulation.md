@@ -1,4 +1,4 @@
-### DNS Manipulation Detection
+## DNS Manipulation Detection
 
 *  M. Trevisan, I. Drago, M. Mellia, and M. M. Munafo`.  [Automatic Detection of DNS Manipulations](https://iris.polito.it/retrieve/handle/11583/2697987/183374/paper.pdf), 2017 IEEE International Conference on Big Data (Big Data), Dec 2017.
 
@@ -18,7 +18,7 @@ Note: The project has a [GitHub Repository](https://github.com/SmartData-Polito/
 
 * Baojun Liu, Chaoyi Lu, Haixin Duan, Ying Liu, Zhou Li, Shuang Hao, and Min Yang. [Who Is Answering My Queries: Understanding and Characterizing Interception of the DNS Resolution Path](https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-liu_0.pdf), USENIX Security 2018.
 
-### DNS Manipulation Prevention
+## DNS Manipulation Prevention
 
 * Nadhem J. AlFardan and Kenneth G. Paterson. [An Analysis of DepenDNS](https://www.isg.rhul.ac.uk/~kp/DepenDNS.pdf), ISC, 2010.
 
@@ -38,7 +38,7 @@ Note: The project has a [GitHub Repository](https://github.com/SmartData-Polito/
 
 * Roberto Perdisci, Manos Antonakakis, Xiapu Luo and Wenke Lee. [WSEC DNS: Protecting Recursive DNS Resolvers from Poisoning Attacks](https://www.researchgate.net/publication/224596770_WSEC_DNS_Protecting_recursive_DNS_resolvers_from_poisoning_attacks), Dependable Systems & Networks, 2009. 
 
-### Attacks
+## Attacks
 * Markus Brandt, Tiaxing Dai, Amit Klein, Haya Shulma and Michael Waidner. [Domain Validation++ For MitM-Resilient PKI](https://dl.acm.org/doi/abs/10.1145/3243734.3243790), CCS, 2018.
 
 * Shuai Hao and Yubao Zhang and Haining Wang and Angelos Stavrou. [End-Users Get Maneuvered: Empirical Analysis of Redirection Hijacking in Content Delivery Networks](https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-hao.pdf), USENIX Security, 2018.
@@ -47,7 +47,7 @@ Note: The project has a [GitHub Repository](https://github.com/SmartData-Polito/
 
 * Xiaofeng Zheng, Tsinghua University; Qi An Xin Technology Research Institute; Chaoyi Lu and Jian Peng. [Poison Over Troubled Forwarders: A Cache Poisoning Attack Targeting DNS Forwarding Devices](https://www.usenix.org/system/files/sec20-zheng.pdf), USENIX Security 2020.
 
-### Dangling DNS and Malicious Re-registration
+## Dangling DNS and Malicious Re-registration
 
 * Daiping Liu, Shuai Hao, and Haining Wang [All Your DNS Records Point to Us](https://shhaos.github.io/papers/ccs16-dares.pdf), CCS 2016.
 
@@ -69,11 +69,11 @@ Note: The project has a [GitHub Repository](https://github.com/SmartData-Polito/
 
 * Eihal Alowaisheq, Siyuan Tang, Zhihao Wang, Fatemah Alharbi, Xiaojing Liao, and XiaoFeng Wang. [Zombie Awakening: Stealthy Hijacking of Active Domains through DNS Hosting Referral](https://www.xiaojingliao.com/uploads/9/7/0/2/97024238/ccs20-stalens.pdf), CCS 2020.
 
-### Domain Shadowing
+## Domain Shadowing
 
 * Daiping Liu, Zhou Li, Kun Du, Haining Wang, Baojun Liu, and Haixin Duan. [Don’t Let One Rotten Apple Spoil the Whole Barrel: Towards Automated Detection of Shadowed Domains.](https://acmccs.github.io/papers/p537-liuA.pdf), ACM SIGSAC Conference on Computer and Communications Security, 2017.
 
-### Measurements
+## Measurements
 
 * David Dagon , Manos Antonakakis , Kevin Day , Xiapu Luo , Christopher P. Lee and Wenke Lee. [Recursive DNS Architectures and Vulnerability Implications](https://astrolavos.gatech.edu/articles/recursive_dns_architectures.pdf), NDSS, 2009.
 
