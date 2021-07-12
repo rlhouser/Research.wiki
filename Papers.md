@@ -2,7 +2,7 @@
 
 [Censorship and Net Neutrality](https://github.com/rlhouser/DNS/wiki/Censorship-and-Net-Neutrality)
 
-[Centralization and Dependency](https://github.com/rlhouser/DNS/wiki/Centralization)
+[Centralization and Dependency](https://github.com/rlhouser/DNS/wiki/Centralization_and_Dependency)
 
 [DNS Privacy](https://github.com/rlhouser/DNS/wiki/DNS-Privacy)
 
