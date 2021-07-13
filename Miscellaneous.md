@@ -14,6 +14,9 @@
 
 * Lixin Wang and Jianhua Yang. [A research survey in stepping-stone intrusion detection](https://jwcn-eurasipjournals.springeropen.com/track/pdf/10.1186/s13638-018-1303-2.pdf), EURASIP Journal on Wireless Communications and Networking, 2018. 
 
+
+* Sumayah Alrwais, Kan Yuan, Eihal Alowaisheq, Xiaojing Liao, Alina Oprea, XiaoFeng Wang, and Zhou Li. [Catching Predators at Watering Holes: Finding and Understanding Strategically Compromised Websites](https://homes.luddy.indiana.edu/xw7/papers/WateringHole.pdf), ACSAC 2016.
+ 
 ## Measurements
 
 * J. Jung, E. Sit and H. Balakrishnan. [DNS Performance and the Effectiveness of Caching](http://www.nms.lcs.mit.edu/papers/dns-ton2002.pdf), IEEE/ACM Transactions on Networking, 2002.
