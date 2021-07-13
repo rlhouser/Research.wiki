@@ -54,3 +54,5 @@
 * Stefano Schiavoni, Federico Maggi, Lorenzo Cavallaro, and Stefano Zanero. [Phoenix: DGA-Based Botnet Tracking and Intelligence](http://www.syssec-project.eu/m/page-media/3/schiavoni-dimva14-phoenix.pdf), DIMVA, 2014.
 
 * Manos Antonakakis, Roberto Perdisci, Yacin Nadji, Nikolaos Vasiloglou, Saeed Abu-Nimeh, Wenke Lee and David Dagon. [From Throw-Away Traffic to Bots: Detecting the Rise of DGA-Based Malware](https://www.usenix.org/system/files/conference/usenixsecurity12/sec12-final127.pdf), USENIX Security, 2012.
+
+* Terry Nelms, Roberto Perdisci, and Mustaque Ahamad. [ExecScent: Mining for New C&C Domains in Live Networks with Adaptive Control Protocol Templates](https://www.usenix.org/system/files/conference/usenixsecurity13/sec13-paper_nelms.pdf), USENIX conference on Security (SEC), 2013.
