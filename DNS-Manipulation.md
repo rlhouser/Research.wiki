@@ -47,6 +47,9 @@ Note: The project has a [GitHub Repository](https://github.com/SmartData-Polito/
 
 * Xiaofeng Zheng, Tsinghua University; Qi An Xin Technology Research Institute; Chaoyi Lu and Jian Peng. [Poison Over Troubled Forwarders: A Cache Poisoning Attack Targeting DNS Forwarding Devices](https://www.usenix.org/system/files/sec20-zheng.pdf), USENIX Security 2020.
 
+* Keyu Man, Zhiyun Qian, Zhongjie Wang, Xiaofeng Zheng, Youjun Huang, and Haixin Duan. [DNS Cache Poisoning Attack Reloaded: Revolutions with Side Channels](https://www.cs.ucr.edu/~zhiyunq/pub/ccs20_dns_poisoning.pdf), CCS, 2020.
+
+
 ## Dangling DNS and Malicious Re-registration
 
 * Daiping Liu, Shuai Hao, and Haining Wang [All Your DNS Records Point to Us](https://shhaos.github.io/papers/ccs16-dares.pdf), CCS 2016.
@@ -88,3 +91,7 @@ Note: The project has a [GitHub Repository](https://github.com/SmartData-Polito/
 * KyoungSoo Park, Vivek S. Pai, Larry Peterson and Zhe Wang. [CoDNS: Improving DNS Performance and Reliability via Cooperative Lookups](https://www.usenix.org/legacy/events/osdi04/tech/full_papers/park/park.pdf), Symposium on Opearting Systems Design & Implementation, 2006. 
 
 * Sooel Son and Vitaly Shmatikov. [The Hitchhiker’s Guide to DNS Cache Poisoning](https://www.cs.cornell.edu/~shmat/shmat_securecomm10.pdf), International Conference on Security and Privacy in Communication Systems, 2010.
+
+* Anastasios Stasinopoulos, C. Ntantogian, and C. Xenakis. [The weakest link in the network: exploiting ADSL routers](http://cgi.di.uoa.gr/%7Exenakis/Published/51-ISSPIT-2013/ASDL-routers-exploitation-cameraready.pdf), IEEE International Symposium on Signal Processing and Information Technology, 2013.
+
+* 
