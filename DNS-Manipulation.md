@@ -49,6 +49,7 @@ Note: The project has a [GitHub Repository](https://github.com/SmartData-Polito/
 
 * Keyu Man, Zhiyun Qian, Zhongjie Wang, Xiaofeng Zheng, Youjun Huang, and Haixin Duan. [DNS Cache Poisoning Attack Reloaded: Revolutions with Side Channels](https://www.cs.ucr.edu/~zhiyunq/pub/ccs20_dns_poisoning.pdf), CCS, 2020.
 
+* Fatemah Alharbi, Jie Chang, Yuchen Zhou, Feng Qian, Zhiyun Qian, and Nael Abu-Ghazaleh. [Collaborative Client-Side DNS Cache Poisoning Attack](https://www.cs.ucr.edu/~nael/pubs/infocom19.pdf), IEEE INFOCOM, 2019.
 
 ## Dangling DNS and Malicious Re-registration
 
@@ -94,4 +95,6 @@ Note: The project has a [GitHub Repository](https://github.com/SmartData-Polito/
 
 * Anastasios Stasinopoulos, C. Ntantogian, and C. Xenakis. [The weakest link in the network: exploiting ADSL routers](http://cgi.di.uoa.gr/%7Exenakis/Published/51-ISSPIT-2013/ASDL-routers-exploitation-cameraready.pdf), IEEE International Symposium on Signal Processing and Information Technology, 2013.
 
-* 
+* Jeman Park, Manar Mohaisen, and Aziz Mohaisen. [Investigating DNS Manipulation by Open DNS Resolvers](https://www.researchgate.net/publication/337580650_Investigating_DNS_Manipulation_by_Open_DNS_Resolvers), CoNEXT, 2019.
+
+ 
