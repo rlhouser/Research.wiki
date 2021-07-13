@@ -17,3 +17,5 @@
 * Payap Sirinam, Nate Mathews, Mohammad Saidur Rahman, and Matthew Wright. [Triplet Fingerprinting: More Practical and Portable Website Fingerprinting with N-shot Learning](https://dl.acm.org/doi/pdf/10.1145/3319535.3354217), CCS, 2019.
 
 * Tao Wang and Ian Goldberg. [On Realistically Attacking Tor with Website Fingerprinting](http://cacr.uwaterloo.ca/techreports/2015/cacr2015-09.pdf), Proceedings on Privacy Enhancing Technologies, 2016.
+
+* Brad Miller, Ling Huang, A. D. Joseph, and J. D. Tygar. [I Know Why You Went to the Clinic: Risks and Realization of HTTPS Traffic Analysis](https://arxiv.org/pdf/1403.0297.pdf), PETS, 2014.
