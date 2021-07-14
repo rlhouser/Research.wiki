@@ -27,3 +27,5 @@
 * Raffaele Sommese, Giovane C.M. Moura, Mattijs Jonker, Roland van Rijswijk-Deij, Alberto Dainotti, K.C. Claffy, and Anna Sperotto. [When parents and children disagree: Diving into DNS delegation inconsistency](https://www.caida.org/catalog/papers/2020_when_parents_children_disagree/when_parents_children_disagree.pdf), PAM, 2020.
 
 * Nguyen Phong Hoang, Arian Akhavan Niaki, Michalis Polychronakis, and Phillipa Gill. [The Web is Still Small After More Than a Decade](https://arxiv.org/pdf/2004.04623.pdf), ACM SIGCOMM Computer Communication Review, 2020.
+
+* Aqsa Kashaf, Vyas Sekar, and Yuvraj Agarwal. [Analyzing Third Party Service Dependencies in Modern Web Services: Have We Learned from the Mirai-Dyn Incident?](https://dl.acm.org/doi/pdf/10.1145/3419394.3423664), IMC, 2020.
