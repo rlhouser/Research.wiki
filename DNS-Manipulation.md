@@ -80,7 +80,6 @@
 
 ## Measurements
 
-
 * A. Klein, H. Shulman, and M. Waidner. [Internet-Wide Study of DNS Cache Injections](https://cs.colostate.edu/~cs557/papers/KSW17.pdf), INFOCOM, 2017. 
 
 * A. Stasinopoulos, C. Ntantogian, and C. Xenakis. [The weakest link in the network: exploiting ADSL routers](http://cgi.di.uoa.gr/%7Exenakis/Published/51-ISSPIT-2013/ASDL-routers-exploitation-cameraready.pdf), IEEE International Symposium on Signal Processing and Information Technology, 2013.
@@ -89,7 +88,7 @@
 
 * D. Dagon , M. Antonakakis , K. Day , X. Luo , C. P. Lee, and W. Lee. [Recursive DNS Architectures and Vulnerability Implications](https://astrolavos.gatech.edu/articles/recursive_dns_architectures.pdf), NDSS, 2009.
 
-* K. Park, V. S. Pai, L. Peterson and Z. Wang. [CoDNS: Improving DNS Performance and Reliability via Cooperative Lookups](https://www.usenix.org/legacy/events/osdi04/tech/full_papers/park/park.pdf), Symposium on Opearting Systems Design & Implementation, 2006. 
+* K. Park, V. S. Pai, L. Peterson and Z. Wang. [CoDNS: Improving DNS Performance and Reliability via Cooperative Lookups](https://www.usenix.org/legacy/events/osdi04/tech/full_papers/park/park.pdf), Symposium on Operarting Systems Design & Implementation, 2006. 
 
 * J. Park, M. Mohaisen, and A. Mohaisen. [Investigating DNS Manipulation by Open DNS Resolvers](https://www.researchgate.net/publication/337580650_Investigating_DNS_Manipulation_by_Open_DNS_Resolvers), CoNEXT, 2019.
 
