@@ -10,6 +10,8 @@
 
 * Casey Deccio, Alden Hilton, Michael Briggs, Trevin Avery, and Robert Richardson. [Behind Closed Doors: A Network Tale of Spoofing, Intrusion, and False DNS Security](https://casey.byu.edu/papers/2020_imc_behind_closed_doors.pdf), IMC, 2020.
 
+* Amreesh Phokeer, Alain Aina and David Johnson. [DNS Lame delegations: A case-study of public reverse DNS records in the African Region](https://www.researchgate.net/publication/311675561_DNS_Lame_delegations_A_case-study_of_public_reverse_DNS_records_in_the_African_Region), AFRICOMM, 2016.
+
 * Keqiang He, Alexis Fisher, Liang Wang, Aaron Gember, Aditya Akella and Thomas Ristenpart. [Next Stop, the Cloud: Understanding Modern Web Service Deployment in EC2 and Azure](http://pages.cs.wisc.edu/~akella/papers/cloudmeasure-imc13.pdf), IMC, 2013.
 
 * Peter B. Danzig, Katia Obrazka and Anant Kumar. [An Analysis of Wide-Area Name Server Traffic](https://www.cs.princeton.edu/courses/archive/fall06/cos561/papers/danzig92.pdf), In Conference proceedings on Communications architectures & protocols (SIGCOMM), 1992.
