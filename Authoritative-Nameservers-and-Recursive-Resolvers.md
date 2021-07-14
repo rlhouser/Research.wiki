@@ -36,4 +36,4 @@
 
 * Vasileios Pappas, Zhiguo Xu, Songwu Lu, Daniel Massey, Andreas Terzis, and Lixia Zhang. [Impact of Configuration Errors on DNS Robustness](https://www.cs.colostate.edu/~massey/pubs/conf/massey_sigcomm04.pdf), ACM SIGCOMM Computer Communication Review, 2004.
 
-
+* Abhishta Abhishta, Roland van Rijswijk-Deij, and Lambert J. M. Nieuwenhuis. [Measuring the Impact of a Successful DDoS Attack on the Customer Behaviour of Managed DNS Service Providers](https://ris.utwente.nl/ws/files/48829090/Measuring_Abhishta.pdf), ACM SIGCOMM Computer Communication Review, 2018. 
