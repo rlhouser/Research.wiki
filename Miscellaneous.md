@@ -14,7 +14,6 @@
 
 * Lixin Wang and Jianhua Yang. [A research survey in stepping-stone intrusion detection](https://jwcn-eurasipjournals.springeropen.com/track/pdf/10.1186/s13638-018-1303-2.pdf), EURASIP Journal on Wireless Communications and Networking, 2018. 
 
-
 * Sumayah Alrwais, Kan Yuan, Eihal Alowaisheq, Xiaojing Liao, Alina Oprea, XiaoFeng Wang, and Zhou Li. [Catching Predators at Watering Holes: Finding and Understanding Strategically Compromised Websites](https://homes.luddy.indiana.edu/xw7/papers/WateringHole.pdf), ACSAC 2016.
 
 * Bum Jun Kwon, Virinshi Srinivas, Amol Deshpande and Tudor Dumitras. [Catching Worms, Trojan Horses and PUPs: Unsupervised Detection of Silent Delivery Campaigns](https://gangw.cs.illinois.edu/class/cs598/papers/ndss2017_worm.pdf), NDSS, 2017.
@@ -27,7 +26,12 @@
 
 * Gianluca Stringhini, Christopher Kruegel, and Giovanni Vigna. [Shady Paths: Leveraging Surfing Crowds to Detect Malicious Web Pages](https://sites.cs.ucsb.edu/~vigna/publications/2013_CCS_ShadyPaths.pdf), CCS, 2013.
 
- 
+* Hao Yang, Kun Du, Yubao Zhang, Shuang Hao, Zhou Li, Mingxuan Liu, Haining Wang, Haixin Duan, Yazhou Shi, Xiaodong Su, Guang Liu and Zhifeng Geng. [Casino Royale: A Deep Exploration of Illegal Online Gambling](https://cpb-us-e2.wpmucdn.com/faculty.sites.uci.edu/dist/5/764/files/2019/11/acsac19.pdf), ACSAC, 2019.
+
+* Damon McCoy, Andreas Pitsillidis, Grant Jordan, Nicholas Weaver, Christian Kreibich, Brian Krebs, Geoffrey M. Voelker, Stefan Savage, and Kirill Levchenko. [PharmaLeaks: Understanding the Business of Online Pharmaceutical Affiliate Programs](https://www.usenix.org/system/files/conference/usenixsecurity12/sec12-final204.pdf), USENIX Security, 2012. 
+
+* Kevin Borgolte, Christopher Kruegel and Giovanni Vigna. [Delta: Automatic Identification of Unknown Web-based Infection Campaigns](https://sites.cs.ucsb.edu/~chris/research/doc/ccs13_delta.pdf), CCS, 2013.
+
 ## Measurements
 
 * J. Jung, E. Sit and H. Balakrishnan. [DNS Performance and the Effectiveness of Caching](http://www.nms.lcs.mit.edu/papers/dns-ton2002.pdf), IEEE/ACM Transactions on Networking, 2002.
@@ -75,3 +79,4 @@
 * Nathanael Tombs, Eleonore Fournier-Tombs. [Ambiguity in authenticity of top-level Coronavirus-related domains](https://misinforeview.hks.harvard.edu/wp-content/uploads/2020/08/tombs_authenticity_coronavirus_domains_20200831.pdf), Harvard Kennedy School (HKS) Misinformation Review, 2020.
 
 * Kun Du, Hao Yang, Zhou Li, Haixin Duan and Kehuan Zhang. [The Ever-Changing Labyrinth: A Large-Scale Analysis of Wildcard DNS Powered Blackhat SEO](https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_du.pdf), USENIX Security, 2016.
+
