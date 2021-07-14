@@ -73,3 +73,5 @@
 * Sudheesh Singanamalla, Esther Han Beol Jang, Richard Anderson, Tadayoshi Kohno, and Kurtis Heimerl. [Accept the Risk and Continue: Measuring the Long Tail of Government https Adoption](https://homes.cs.washington.edu/~yoshi/papers/imc20.pdf), IMC, 2020.
 
 * Nathanael Tombs, Eleonore Fournier-Tombs. [Ambiguity in authenticity of top-level Coronavirus-related domains](https://misinforeview.hks.harvard.edu/wp-content/uploads/2020/08/tombs_authenticity_coronavirus_domains_20200831.pdf), Harvard Kennedy School (HKS) Misinformation Review, 2020.
+
+* Kun Du, Hao Yang, Zhou Li, Haixin Duan and Kehuan Zhang. [The Ever-Changing Labyrinth: A Large-Scale Analysis of Wildcard DNS Powered Blackhat SEO](https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_du.pdf), USENIX Security, 2016.
