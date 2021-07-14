@@ -16,6 +16,17 @@
 
 
 * Sumayah Alrwais, Kan Yuan, Eihal Alowaisheq, Xiaojing Liao, Alina Oprea, XiaoFeng Wang, and Zhou Li. [Catching Predators at Watering Holes: Finding and Understanding Strategically Compromised Websites](https://homes.luddy.indiana.edu/xw7/papers/WateringHole.pdf), ACSAC 2016.
+
+* Bum Jun Kwon, Virinshi Srinivas, Amol Deshpande and Tudor Dumitras. [Catching Worms, Trojan Horses and PUPs: Unsupervised Detection of Silent Delivery Campaigns](https://gangw.cs.illinois.edu/class/cs598/papers/ndss2017_worm.pdf), NDSS, 2017.
+
+* B. J. Kwon, J. Mondal, J. Jang, L. Bilge, and T. Dumitraș. [The Dropper Effect: Insights into Malware Distribution with Downloader Graph Analytics](http://users.umiacs.umd.edu/~tdumitra/papers/CCS-2015.pdf), CCS, 2015.
+
+* Zhou Li, Sumayah Alrwais, Yinglian Xie, Fang Yu and XiaoFeng Wang. [Finding the Linchpins of the Dark Web: a Study on Topologically Dedicated Hosts on Malicious Web Infrastructures], IEEE, Symposium on Security and Privacy, 2013.
+
+* Luca Invernizzi, Stanislav Miskovic, Ruben Torres, Christopher Kruegel, Sabyasachi Saha, Giovanni Vigna, Sung-Ju Lee and Marco Mellia. [Nazca: Detecting Malware Distribution in Large-Scale Networks](http://www.covert.io/research-papers/security/Nazca%20-%20%20Detecting%20Malware%20Distribution%20in%20Large-Scale%20Networks.pdf), NDSS, 2014.
+
+* Gianluca Stringhini, Christopher Kruegel, and Giovanni Vigna. [Shady Paths: Leveraging Surfing Crowds to Detect Malicious Web Pages](https://sites.cs.ucsb.edu/~vigna/publications/2013_CCS_ShadyPaths.pdf), CCS, 2013.
+
  
 ## Measurements
 
