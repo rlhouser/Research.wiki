@@ -1,3 +1,5 @@
+[Authoritative Nameservers and Recursive Resolvers](https://github.com/rlhouser/Research/wiki/Authoritative-Nameservers-and-Recursive-Resolvers)
+
 [DNS Manipulation](https://github.com/rlhouser/DNS/wiki/DNS-Manipulation)
 
 [Censorship and Net Neutrality](https://github.com/rlhouser/DNS/wiki/Censorship-and-Net-Neutrality)
