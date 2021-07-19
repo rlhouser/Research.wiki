@@ -12,7 +12,7 @@
 
 [DNS Privacy](https://github.com/rlhouser/DNS/wiki/DNS-Privacy)
 
-[Fast Flux, DGAs and Botnets](https://github.com/rlhouser/DNS/wiki/Fast-Flux)
+[Fast Flux, DGAs and Botnets](https://github.com/rlhouser/Research/wiki/Fast-Flux,--DGAs-and-Botnets)
 
 [Miscellaneous](https://github.com/rlhouser/DNS/wiki/Miscellaneous)
 
