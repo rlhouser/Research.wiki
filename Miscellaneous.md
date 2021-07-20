@@ -27,7 +27,7 @@
 
 * Y. Zhang and V. Paxson. [Detecting Stepping Stones](https://www.usenix.org/legacy/events/sec2000/full_papers/zhangstepping/zhangstepping.pdf), USENIX Security, 2000.
 
-* Z. Li, S. Alrwais, Y. Xie, F. Yu and X. Wang. [Finding the Linchpins of the Dark Web: a Study on Topologically Dedicated Hosts on Malicious Web Infrastructures], Symposium on Security and Privacy, 2013.
+* Z. Li, S. Alrwais, Y. Xie, F. Yu and X. Wang.[Finding the Linchpins of the Dark Web: a Study on Topologically Dedicated Hosts on Malicious Web Infrastructures](http://www.ieee-security.org/TC/SP2013/papers/4977a112.pdf), Symposium on Security and Privacy, 2013.
 
 ## Measurements
 
