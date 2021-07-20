@@ -1,3 +1,5 @@
+* A. Herzberg and H. Shulman. [Vulnerable Delegation of DNS Resolution](https://www.researchgate.net/publication/253954679_Vulnerable_Delegation_of_DNS_Resolution), ESORICS 2013.
+
 * A. Kashaf, V. Sekar and Y. Agarwal. [Analyzing Third Party Service Dependencies in Modern Web Services: Have We Learned from the Mirai-Dyn Incident?](https://dl.acm.org/doi/pdf/10.1145/3419394.3423664), IMC, 2020.
 
 * A. Natarajan, P. Ning, Y. Liu, S. Jajodia and S. E. Hutchinson. [NSDMiner: Automated Discovery of Network Service Dependencies](https://www.researchgate.net/publication/228441259_NSDMiner_Automated_Discovery_of_Network_Service_Dependencies), INFOCOM, 2012.
